@@ -1,0 +1,26 @@
+/* CSS Externo */
+
+/*
+    Quando usar ID ou classe?
+    ID -> fica restrito à apenas uma tag.
+    Classe -> Caso seja necessário usar um estilo para mais de uma tag.
+*/
+
+/* Tag */
+h1 {
+    font-size: 64px;
+}
+
+h2 {
+    color: blue;
+}
+
+/* ID */
+#titulo {
+    background-color: bisque;
+}
+
+/* Classe */
+.titulo {
+    font-size: 48px;
+}
